@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+/* Design tokens exported from the Banani design, mapped to Tailwind v4 theme
+   variables so they're available as utilities (bg-primary, text-foreground, etc). */
+@theme {
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-headings: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --color-background: #ffffff;
+  --color-foreground: #111111;
+  --color-border: #e4e4e4;
+  --color-primary: #1a6bff;
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #f0f5ff;
+  --color-secondary-foreground: #1a6bff;
+  --color-muted: #f5f5f5;
+  --color-muted-foreground: #7a7a7a;
+  --color-dark: #111111;
+  --color-dark-foreground: #ffffff;
+  --color-accent: #e8f0fe;
+
+  --radius-sm: 4px;
+  --radius-lg: 16px;
+  --radius-xl: 32px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  -webkit-font-smoothing: antialiased;
+}
